@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CECCHINI - Pedidos & Reparaciones</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>CECCHINI</h1>
+    <h2>CABA · Cabildo</h2>
+  </header>
+
+  <main>
+    <div class="acciones">
+      <button class="btn" onclick="mostrarVista('pedidos')">Pedidos</button>
+      <button class="btn" onclick="mostrarVista('reparaciones')">Reparaciones</button>
+    </div>
+
+    <!-- Vista Pedidos -->
+    <section id="vista-pedidos" class="vista">
+      <h3>Consulta de Pedidos</h3>
+      <div class="buscador">
+        <label for="dniPedidos" class="sr-only">DNI</label>
+        <input type="text" id="dniPedidos" placeholder="Ingresá tu DNI" inputmode="numeric" />
+        <button class="btn" onclick="buscarPorDNI('pedido')">Buscar</button>
+      </div>
+      <div id="resultadosPedidos" class="resultados"></div>
+    </section>
+
+    <!-- Vista Reparaciones -->
+    <section id="vista-reparaciones" class="vista">
+      <h3>Consulta de Reparaciones</h3>
+      <div class="buscador">
+        <label for="dniReparaciones" class="sr-only">DNI</label>
+        <input type="text" id="dniReparaciones" placeholder="Ingresá tu DNI" inputmode="numeric" />
+        <button class="btn" onclick="buscarPorDNI('reparacion')">Buscar</button>
+      </div>
+      <div id="resultadosReparaciones" class="resultados"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Pedidos & Reparaciones</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

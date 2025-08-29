@@ -1,0 +1,82 @@
+/* Tipografía y colores base */
+@font-face {
+  font-family: "DidotFallback";
+  src: local("Didot");
+  font-display: swap;
+}
+:root {
+  --bordo: #800020;
+  --bordo-oscuro: #6c001b;
+  --blanco: #ffffff;
+  --acento: #b22234;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: "Didot", "DidotFallback", "Bodoni Moda", serif;
+  background-color: var(--bordo);
+  color: var(--blanco);
+  margin: 0;
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  text-align: center;
+}
+
+header { padding: 24px 16px; }
+h1 { margin: 0; font-size: clamp(2.2rem, 4vw, 3.2rem); letter-spacing: 0.05em; }
+h2 { margin: 4px 0 0; font-size: clamp(1.1rem, 2.2vw, 1.4rem); font-weight: 400; opacity: 0.9; }
+h3 { margin: 12px 0 16px; font-weight: 500; }
+
+.acciones { margin-top: 8px; }
+
+.btn {
+  background: var(--blanco);
+  color: var(--bordo);
+  border: 0;
+  padding: 10px 18px;
+  margin: 8px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.btn:hover { background: var(--acento); color: var(--blanco); }
+
+main { width: min(980px, 92%); margin: 0 auto; }
+
+.vista { display: none; margin-top: 20px; }
+
+.buscador {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  width: min(580px, 100%);
+  margin: 0 auto 16px;
+}
+.buscador input {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,.2);
+  outline: none;
+}
+
+.resultados { display: grid; gap: 12px; margin: 12px auto 40px; width: min(800px, 100%); }
+
+.tarjeta {
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.15);
+  border-radius: 14px;
+  padding: 14px 16px;
+  text-align: left;
+}
+.tarjeta p { margin: 6px 0; line-height: 1.45; }
+.tarjeta strong { color: #fff; }
+
+footer { padding: 18px 10px; font-size: .95rem; opacity: .9; }
+
+/* Accesibilidad */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+}
